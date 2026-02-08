@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+<div class="card">
+    <h2>📝 Quiz Module</h2>
+
+    <ul>
+        {% for q in quiz %}
+        <li>{{ q }}</li>
+        {% endfor %}
+    </ul>
+
+    <a href="/">⬅ Back to Home</a>
+</div>
+
+</div>
+
+</body>
+</html>

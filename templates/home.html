@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI Video Summarizer</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="container">
+
+<header>
+    <h1>🎥 AI Video Summarizer</h1>
+    <p>Summarize YouTube videos & generate quizzes</p>
+</header>
+
+<div class="card">
+    <form method="POST" action="/process">
+        <input type="text" name="url" placeholder="Paste YouTube URL" required>
+        <button type="submit">Process Video</button>
+    </form>
+</div>
+
+</div>
+
+</body>
+</html>
